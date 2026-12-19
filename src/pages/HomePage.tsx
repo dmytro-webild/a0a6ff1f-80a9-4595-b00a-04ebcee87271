@@ -26,21 +26,25 @@ export default function HomePage() {
           introDelay={1.1}
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/baked-fish-dorado-with-lemon-fresh-salad-white-plate_2829-11062.jpg?_wi=1",
-              imageAlt: "grilled fish with fresh salad"
+              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-delicious-eggplant-dish_23-2150410407.jpg",
+              imageAlt: "Flat lay delicious eggplant dish"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-avocado-salad-rustic-wooden-table_123827-20477.jpg?_wi=1",
-              imageAlt: "salmon and avocado salad"
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-salad_74190-602.jpg",
+              imageAlt: "Salmon salad"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/freshly-baked-artisan-sourdough-bread-linen-cloth-with-flour-dust_84443-91228.jpg",
-              imageAlt: "artisan sourdough bread with flour"
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-fresh-bread-wooden-board_23-2149638021.jpg",
+              imageAlt: "High angle fresh bread on wooden board"
+            },
+            {
+              imageSrc: "https://img.b2bpic.net/free-photo/beetroot-salad-with-pomegranate-herbs_140725-1705.jpg",
+              imageAlt: "Beetroot salad with pomegranate and herbs"
             }
           ]}
           sticker={{
-            imageSrc: "https://img.b2bpic.net/free-photo/fresh-red-variety-tomatoes-with-basil-spices-pepper-tomato-vegetable-concept-vegan-diet-food-harvesting-tomatoes_1150-37830.jpg",
-            imageAlt: "fresh tomatoes with basil"
+            imageSrc: "https://img.b2bpic.net/free-photo/front-view-fresh-red-tomatoes-isolated_140725-20713.jpg",
+            imageAlt: "Front view fresh red tomatoes isolated"
           }}
         />
       </div>

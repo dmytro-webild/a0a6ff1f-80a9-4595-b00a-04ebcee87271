@@ -10,15 +10,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #d62a1e;
+  --primary-cta: #e63e2e;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #9fd36b;
-  --secondary-cta-text: #1d2a12;
-  --background-accent: #ffb238;
+  --secondary-cta: #1e3a24;
+  --secondary-cta-text: #f5ece2;
+  --background-accent: #f59e0b;
 
-  --background: #fbefdc;
-  --foreground: #221510;
-  --card: #ffffff;
+  --background: #110e0c;
+  --foreground: #f5ece2;
+  --card: #1c1815;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,16 +26,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f0dcbc;
-  --muted-foreground: #5b4330;
+  --muted: #241f1b;
+  --muted-foreground: #a69888;
   --accent: var(--background-accent);
-  --accent-foreground: #221510;
-  --deep: #1f7a3d;
-  --deep-foreground: #fbefdc;
-  --destructive: #b3120f;
+  --accent-foreground: #110e0c;
+  --deep: #16291a;
+  --deep-foreground: #f5ece2;
+  --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: #d3c2a8;
-  --input: #ffffff;
+  --border: #332b24;
+  --input: #1c1815;
   --ring: var(--primary-cta);
 
   --font-heading: "Mouse Memoirs", "Bebas Neue", Impact, sans-serif;
@@ -45,7 +45,7 @@
   --heading-tracking: 0.015em;
   --heading-leading: 0.86;
   --title-stroke: 0.067em;
-  --title-stroke-color: #ffffff;
+  --title-stroke-color: #f5ece2;
   --text-display: clamp(6.3rem, 16vw, 14.4rem);
   --text-h1: clamp(5.85rem, 15vw, 13.5rem);
   --text-h2: clamp(3.4rem, 9vw, 8.1rem);

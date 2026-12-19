@@ -26,11 +26,11 @@ export default function HomePage() {
           introDelay={1.1}
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/baked-fish-dorado-with-lemon-fresh-salad-white-plate_2829-11062.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/baked-fish-dorado-with-lemon-fresh-salad-white-plate_2829-11062.jpg?_wi=1",
               imageAlt: "grilled fish with fresh salad"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-avocado-salad-rustic-wooden-table_123827-20477.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-avocado-salad-rustic-wooden-table_123827-20477.jpg?_wi=1",
               imageAlt: "salmon and avocado salad"
             },
             {

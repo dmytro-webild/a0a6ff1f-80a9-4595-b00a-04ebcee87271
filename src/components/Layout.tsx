@@ -61,7 +61,7 @@ export default function Layout() {
           tagline="Fresh, local, seasonal dining open daily from 8:00 AM to 4:00 PM."
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/baked-fish-dorado-with-lemon-fresh-salad-white-plate_2829-11062.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/baked-fish-dorado-with-lemon-fresh-salad-white-plate_2829-11062.jpg?_wi=2",
               imageAlt: "Grilled fish served with fresh seasonal salad"
             },
             {
@@ -73,7 +73,7 @@ export default function Layout() {
               imageAlt: "Avocado and tomato artisanal sandwiches on sourdough"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-avocado-salad-rustic-wooden-table_123827-20477.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-avocado-salad-rustic-wooden-table_123827-20477.jpg?_wi=2",
               imageAlt: "Salmon and fresh avocado salad bowl"
             }
           ]}

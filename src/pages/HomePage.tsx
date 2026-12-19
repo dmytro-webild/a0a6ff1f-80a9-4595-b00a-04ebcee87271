@@ -26,21 +26,25 @@ export default function HomePage() {
           introDelay={1.1}
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/baked-fish-dorado-with-lemon-fresh-salad-white-plate_2829-11062.jpg?_wi=1",
-              imageAlt: "grilled fish with fresh salad"
+              imageSrc: "photo://gourmet farm to table dish with roasted vegetables and fresh herbs",
+              imageAlt: "Gourmet farm to table dish with roasted vegetables and fresh herbs"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/salmon-avocado-salad-rustic-wooden-table_123827-20477.jpg?_wi=1",
-              imageAlt: "salmon and avocado salad"
+              imageSrc: "photo://fresh artisan salmon avocado bowl with microgreens",
+              imageAlt: "Fresh artisan salmon avocado bowl with microgreens"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/freshly-baked-artisan-sourdough-bread-linen-cloth-with-flour-dust_84443-91228.jpg",
-              imageAlt: "artisan sourdough bread with flour"
+              imageSrc: "photo://crusty sourdough bread loaf sliced on wooden board",
+              imageAlt: "Crusty sourdough bread loaf sliced on wooden board"
+            },
+            {
+              imageSrc: "photo://vibrant colorful seasonal garden salad with edible flowers",
+              imageAlt: "Vibrant colorful seasonal garden salad with edible flowers"
             }
           ]}
           sticker={{
-            imageSrc: "https://img.b2bpic.net/free-photo/fresh-red-variety-tomatoes-with-basil-spices-pepper-tomato-vegetable-concept-vegan-diet-food-harvesting-tomatoes_1150-37830.jpg",
-            imageAlt: "fresh tomatoes with basil"
+            imageSrc: "photo://fresh organic tomatoes on vine with basil",
+            imageAlt: "Fresh organic tomatoes on vine with basil"
           }}
         />
       </div>

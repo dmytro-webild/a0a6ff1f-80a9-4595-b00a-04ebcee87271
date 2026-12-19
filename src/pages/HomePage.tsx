@@ -26,25 +26,25 @@ export default function HomePage() {
           introDelay={1.1}
           items={[
             {
-              imageSrc: "photo://gourmet farm to table dish with roasted vegetables and fresh herbs",
-              imageAlt: "Gourmet farm to table dish with roasted vegetables and fresh herbs"
+              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-delicious-eggplant-dish_23-2150410407.jpg",
+              imageAlt: "Flat lay delicious eggplant dish"
             },
             {
-              imageSrc: "photo://fresh artisan salmon avocado bowl with microgreens",
-              imageAlt: "Fresh artisan salmon avocado bowl with microgreens"
+              imageSrc: "https://img.b2bpic.net/free-photo/salmon-salad_74190-602.jpg",
+              imageAlt: "Salmon salad"
             },
             {
-              imageSrc: "photo://crusty sourdough bread loaf sliced on wooden board",
-              imageAlt: "Crusty sourdough bread loaf sliced on wooden board"
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-fresh-bread-wooden-board_23-2149638021.jpg",
+              imageAlt: "High angle fresh bread on wooden board"
             },
             {
-              imageSrc: "photo://vibrant colorful seasonal garden salad with edible flowers",
-              imageAlt: "Vibrant colorful seasonal garden salad with edible flowers"
+              imageSrc: "https://img.b2bpic.net/free-photo/beetroot-salad-with-pomegranate-herbs_140725-1705.jpg",
+              imageAlt: "Beetroot salad with pomegranate and herbs"
             }
           ]}
           sticker={{
-            imageSrc: "photo://fresh organic tomatoes on vine with basil",
-            imageAlt: "Fresh organic tomatoes on vine with basil"
+            imageSrc: "https://img.b2bpic.net/free-photo/front-view-fresh-red-tomatoes-isolated_140725-20713.jpg",
+            imageAlt: "Front view fresh red tomatoes isolated"
           }}
         />
       </div>
